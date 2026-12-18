@@ -57,6 +57,8 @@ Through the firmware's `sdr_verbs_handle` hook, for captures off the board:
 | `port/idf/sdr_capture_s3.c` | ESP-SDR's S3 snapshot capture without its serial protocol |
 | `port/idf/sram_guard.ld` | keeps static data below the dump bank |
 | `esp-sdr/` | upstream ESP-SDR (submodule): calibration and tuning helpers |
+| `port/pc/sdr_radio_sim.cpp` | the receiver in the simulator and the browser twin: a model of the band (three Wi-Fi channels, a hopper, a noise floor), no radio |
+| `crosspad_pc.cmake` | adds it to crosspad-pc's build (kit `sdr`) |
 | `CMakeLists.txt` | the ESP-IDF component: built into the `sdr` kit only (`crosspad-app.json` `kits`), empty in every other image |
 
 Clone with `--recursive` (or `git submodule update --init` inside), or the
