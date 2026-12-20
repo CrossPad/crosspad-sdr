@@ -71,3 +71,9 @@ heartbeat cannot live with.
 ## Licence
 
 GPL-3.0-or-later, as ESP-SDR, which this is built on (`LICENSE`).
+
+## Changelog
+
+- **0.1.2**: runs in the simulator and the browser twin
+- **0.1.1**: fix: CDC verb replies end their line
+- **0.1.0**: first version: spectrum, waterfall and I/Q views
